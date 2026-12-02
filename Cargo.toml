@@ -1,0 +1,33 @@
+[package]
+name = "pixel"
+version = "0.1.0"
+edition = "2024"
+description = "Screen color picker for Windows with a live magnifier, palettes, color harmonies, shades and WCAG contrast."
+license = "GPL-3.0-only"
+repository = "https://github.com/akiciemir/pixel"
+
+[dependencies]
+eframe = "0.37.0"
+egui = "0.37.0"
+global-hotkey = "0.10.0"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg"] }
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
+windows-sys = { version = "0.61", features = [
+    "Win32_Foundation",
+    "Win32_Graphics_Gdi",
+    "Win32_Security",
+    "Win32_System_LibraryLoader",
+    "Win32_System_Threading",
+    "Win32_UI_HiDpi",
+    "Win32_UI_Input_KeyboardAndMouse",
+    "Win32_UI_WindowsAndMessaging",
+] }
+
+[dev-dependencies]
+tempfile = "3.27.0"
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
