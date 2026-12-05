@@ -1,3 +1,4 @@
+<p align="center"><img src="assets/logo.svg" width="96" alt="Pixel"></p>
 <h1 align="center">Pixel</h1>
 <p align="center">Windows için ekran renk seçici. Canlı büyüteç, paletler, renk uyumları, tonlar, WCAG kontrastı.</p>
 <p align="center"><a href="README.md">English</a> | Türkçe</p>

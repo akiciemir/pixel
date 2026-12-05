@@ -1,3 +1,4 @@
+<p align="center"><img src="assets/logo.svg" width="96" alt="Pixel"></p>
 <h1 align="center">Pixel</h1>
 <p align="center">Screen color picker for Windows. Live magnifier, palettes, color harmonies, shades, WCAG contrast.</p>
 <p align="center">English | <a href="README.tr.md">Türkçe</a></p>
