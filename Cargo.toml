@@ -1,6 +1,6 @@
 [package]
 name = "pixel"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 description = "Screen color picker for Windows with a live magnifier, palettes, color harmonies, shades and WCAG contrast."
 license = "GPL-3.0-only"
@@ -23,6 +23,9 @@ windows-sys = { version = "0.61", features = [
     "Win32_UI_Input_KeyboardAndMouse",
     "Win32_UI_WindowsAndMessaging",
 ] }
+
+[build-dependencies]
+embed-resource = "3.0.12"
 
 [dev-dependencies]
 tempfile = "3.27.0"

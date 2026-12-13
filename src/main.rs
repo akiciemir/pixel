@@ -58,6 +58,10 @@ fn main() {
         .with_min_inner_size(MIN_SIZE)
         // eframe shows the window after its first frame; off-screen keeps that frame unseen.
         .with_position([-32000.0, -32000.0]);
+    let viewport = match eframe::icon_data::from_png_bytes(include_bytes!("../assets/pixel.png")) {
+        Ok(icon) => viewport.with_icon(icon),
+        Err(_) => viewport,
+    };
     let viewport = if config.always_on_top {
         viewport.with_always_on_top()
     } else {
